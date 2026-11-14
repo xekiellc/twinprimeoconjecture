@@ -36,15 +36,6 @@
     "publishedAt": "2026-11-11T12:30:00Z"
   },
   {
-    "title": "After 40 years, CERN finds evidence of a one-in-10-billion particle decay",
-    "description": "CERN scientists have finally found evidence of a particle decay so rare that it happens only once in roughly 10 billion decays, ending a search spanning more than 40 years. The breakthrough could help physicists uncover hidden particles and forces that lie be…",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261108233047.htm",
-    "source": {
-      "name": "Science Daily"
-    },
-    "publishedAt": "2026-11-10T00:42:52Z"
-  },
-  {
     "title": "AI has transformed maths — this is how we got here",
     "description": "The story of how maths came to run the world, and created the artificial-intelligence models that might surpass human mathematicians.",
     "url": "https://www.nature.com/articles/d41586-026-03627-6",
@@ -106,5 +97,14 @@
       "name": "Wordpress.com"
     },
     "publishedAt": "2026-10-30T15:02:45Z"
+  },
+  {
+    "title": "AI, Lean, and the Future of Formal Verification, with Lean Creator Leo de Moura",
+    "description": "Leo de Moura on Formal Proofs, AI Agents, and the End of “Trust Me” Code. Subscribe: Apple • Spotify • … More",
+    "url": "https://thedataexchange.media/leo-de-moura-lean-aws/",
+    "source": {
+      "name": "Thedataexchange.media"
+    },
+    "publishedAt": "2026-10-29T15:29:48Z"
   }
 ]
