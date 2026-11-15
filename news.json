@@ -9,15 +9,6 @@
     "publishedAt": "2026-11-13T06:47:13Z"
   },
   {
-    "title": "AI is disrupting math. Is science next?",
-    "description": "Mathematicians will remember 2026 as the year AI changed everything about their field. Scientists may be next in line for disruption",
-    "url": "https://www.scientificamerican.com/article/ai-is-disrupting-math-is-science-next/",
-    "source": {
-      "name": "Scientific American"
-    },
-    "publishedAt": "2026-11-12T16:00:00Z"
-  },
-  {
     "title": "My excellent Conversation with Terence Tao",
     "description": "Here is the audio, video, and transcript. Here is part of the episode summary:\nTyler opens by asking Terence what it feels like to contemplate Euler’s identity, quantum mechanics, the Riemann hypothesis, and Gödel’s incompleteness theorem, before moving into …",
     "url": "https://biztoc.com/x/3db41f0ae958cdb4",
@@ -63,15 +54,6 @@
     "publishedAt": "2026-11-09T00:00:00Z"
   },
   {
-    "title": "Show HN: 25 LTC Bounty to find a bug in Lean 4 formal Yang-Mills proof",
-    "description": "Zero-axiom Lean 4 formal proof (RoundSquare.lean, 74 print axioms checks) of the Yang–Mills Mass Gap Incompatibility Theorem on pure non-compact R^4 &amp; automatic spectral gap on the compact cons...",
-    "url": "https://github.com/Dr-Logvinovich/round-square/blob/main/README.md",
-    "source": {
-      "name": "Github.com"
-    },
-    "publishedAt": "2026-11-08T17:56:19Z"
-  },
-  {
     "title": "An unreleased Anthropic model just helped solve a major quantum-computing question",
     "description": "An unreleased Anthropic model helped solve a longstanding problem in quantum computing — another major math problem solved with AI.",
     "url": "https://www.businessinsider.com/anthropic-quantum-computing-breakthrough-aaronson-ambainis-math-physics-psi-2026-11#article",
@@ -79,6 +61,15 @@
       "name": "Business Insider"
     },
     "publishedAt": "2026-11-07T00:49:10Z"
+  },
+  {
+    "title": "AI could transform mathematics, but humans will still need to be in the loop",
+    "description": "AI solutions to longstanding maths problems have sent shockwaves through the mathematics community.",
+    "url": "https://theconversation.com/ai-could-transform-mathematics-but-humans-will-still-need-to-be-in-the-loop-294982",
+    "source": {
+      "name": "The Conversation Africa"
+    },
+    "publishedAt": "2026-11-06T13:22:49Z"
   },
   {
     "title": "Axiom Math wants to keep AI slop out of mathematics | TechCrunch",
@@ -97,6 +88,15 @@
       "name": "Github.com"
     },
     "publishedAt": "2026-11-04T22:43:54Z"
+  },
+  {
+    "title": "The Year Math Changed Forever",
+    "description": "\"A.I. is solving problems that stumped the field for decades. Mathematicians look to Terence Tao for guidance on their altered world.\"",
+    "url": "https://longreads.com/2026/11/03/terence-tao-navier-stokes-ai-math-millenium-prize/",
+    "source": {
+      "name": "Longreads.com"
+    },
+    "publishedAt": "2026-11-03T17:38:41Z"
   },
   {
     "title": "Collaborative retreat: New developments in the theory of zeta functions",
