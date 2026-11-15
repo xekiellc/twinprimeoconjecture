@@ -9,15 +9,6 @@
     "publishedAt": "2026-11-13T06:47:13Z"
   },
   {
-    "title": "AI is disrupting math. Is science next?",
-    "description": "Mathematicians will remember 2026 as the year AI changed everything about their field. Scientists may be next in line for disruption",
-    "url": "https://www.scientificamerican.com/article/ai-is-disrupting-math-is-science-next/",
-    "source": {
-      "name": "Scientific American"
-    },
-    "publishedAt": "2026-11-12T16:00:00Z"
-  },
-  {
     "title": "My excellent Conversation with Terence Tao",
     "description": "Here is the audio, video, and transcript. Here is part of the episode summary:\nTyler opens by asking Terence what it feels like to contemplate Euler’s identity, quantum mechanics, the Riemann hypothesis, and Gödel’s incompleteness theorem, before moving into …",
     "url": "https://biztoc.com/x/3db41f0ae958cdb4",
@@ -61,6 +52,15 @@
       "name": "Nature.com"
     },
     "publishedAt": "2026-11-09T00:00:00Z"
+  },
+  {
+    "title": "Show HN: 25 LTC Bounty to find a bug in Lean 4 formal Yang-Mills proof",
+    "description": "Zero-axiom Lean 4 formal proof (RoundSquare.lean, 74 print axioms checks) of the Yang–Mills Mass Gap Incompatibility Theorem on pure non-compact R^4 &amp; automatic spectral gap on the compact cons...",
+    "url": "https://github.com/Dr-Logvinovich/round-square/blob/main/README.md",
+    "source": {
+      "name": "Github.com"
+    },
+    "publishedAt": "2026-11-08T17:56:19Z"
   },
   {
     "title": "An unreleased Anthropic model just helped solve a major quantum-computing question",
