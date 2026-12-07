@@ -1,110 +1,110 @@
 [
   {
-    "title": "Show HN: Zero-axiom Lean 4 proof of Yang–Mills R^4 defect via Peano arithmetic",
-    "description": "Zero-axiom Lean 4 formal proof (RoundSquare.lean, 74 print axioms checks) of the Yang–Mills Mass Gap Incompatibility Theorem on pure non-compact R^4 &amp; automatic spectral gap on the compact cons...",
-    "url": "https://github.com/Dr-Logvinovich/round-square",
-    "source": {
-      "name": "Github.com"
-    },
-    "publishedAt": "2026-11-13T06:47:13Z"
-  },
-  {
-    "title": "Show HN: GraphsWithStraightLines.com – 126 trends extended to 2050",
-    "description": "I got curious about what we can and can't learn about the future by plotting straight lines on graphs so I made a little visualiser for all sorts of interesting trends I managed to find, and some summaries on what it could mean for the future. Half tongue-in-…",
-    "url": "https://graphswithstraightlines.com/",
-    "source": {
-      "name": "Graphswithstraightlines.com"
-    },
-    "publishedAt": "2026-11-12T17:03:53Z"
-  },
-  {
-    "title": "My excellent Conversation with Terence Tao",
-    "description": "Here is the audio, video, and transcript. Here is part of the episode summary:\nTyler opens by asking Terence what it feels like to contemplate Euler’s identity, quantum mechanics, the Riemann hypothesis, and Gödel’s incompleteness theorem, before moving into …",
-    "url": "https://biztoc.com/x/3db41f0ae958cdb4",
+    "title": "When AI helps solve a $1 million math problem, who gets the prize?",
+    "description": "The Clay Institute isn't sure who deserves the credit for solving a $1 million math question.\nlucadp/Getty Images\nThe Riemann Hypothesis carries a $1 million prize.\nLast month, it was solved by a mathematician using AI.\nNow, the organization behind the prize …",
+    "url": "https://biztoc.com/x/a9cc6b511cd77699",
     "source": {
       "name": "Biztoc.com"
     },
-    "publishedAt": "2026-11-12T06:02:55Z"
+    "publishedAt": "2026-12-05T10:08:31Z"
   },
   {
-    "title": "Nov. 18th Special Talk: Dorian Goldfeld",
-    "description": "Title: The Quasi Riemann Hypothesis Speaker: Dorian Goldfeld Date, Time, Location: Wednesday, Nov. 18 @4:30 PM – 5:30 PM in Math Hall 520 Abstract: Dorian will give a talk on the recent AI advance and generalizations.",
-    "url": "https://www.math.columbia.edu/2026/11/11/nov-18th-special-talk-dorian-goldfeld/",
-    "source": {
-      "name": "Columbia.edu"
-    },
-    "publishedAt": "2026-11-11T14:16:31Z"
-  },
-  {
-    "title": "OpenAI’s ‘shepherds’ affirm blockbuster physics result",
-    "description": "The company’s appointed team of experts has verified and released the groundbreaking AI-generated proof, which validates bedrock assumptions of the Standard Model of particle physics",
-    "url": "https://www.scientificamerican.com/article/openais-shepherds-affirm-blockbuster-physics-result/",
-    "source": {
-      "name": "Scientific American"
-    },
-    "publishedAt": "2026-11-11T12:30:00Z"
-  },
-  {
-    "title": "AI has transformed maths — this is how we got here",
-    "description": "The story of how maths came to run the world, and created the artificial-intelligence models that might surpass human mathematicians.",
-    "url": "https://www.nature.com/articles/d41586-026-03627-6",
-    "source": {
-      "name": "Nature.com"
-    },
-    "publishedAt": "2026-11-09T00:00:00Z"
-  },
-  {
-    "title": "An unreleased Anthropic model just helped solve a major quantum-computing question",
-    "description": "An unreleased Anthropic model helped solve a longstanding problem in quantum computing — another major math problem solved with AI.",
-    "url": "https://www.businessinsider.com/anthropic-quantum-computing-breakthrough-aaronson-ambainis-math-physics-psi-2026-11#article",
+    "title": "When AI helps solve a $1 million math problem, who gets the prize?",
+    "description": "A mathematician using AI solved the Riemann Hypothesis. Now, the group behind the promised prize money isn't sure who or what deserves the dough.",
+    "url": "https://www.businessinsider.com/ai-math-millennium-prize-money-riemann-hypothesis-claude-2026-12",
     "source": {
       "name": "Business Insider"
     },
-    "publishedAt": "2026-11-07T00:49:10Z"
+    "publishedAt": "2026-12-05T10:03:01Z"
   },
   {
-    "title": "AI could transform mathematics, but humans will still need to be in the loop",
-    "description": "AI solutions to longstanding maths problems have sent shockwaves through the mathematics community.",
-    "url": "https://theconversation.com/ai-could-transform-mathematics-but-humans-will-still-need-to-be-in-the-loop-294982",
+    "title": "Millennium Prize Problems Update",
+    "description": "The Millennium Prize Problems were unveiled by the Clay Mathematics Institute (CMI) at a meeting in Paris in 2000 to celebrate “The Universality of Mathematical Thought”. The Riemann Hypothesis was the most classical and compelling of these challenges. The an…",
+    "url": "https://www.claymath.org/news/millennium-prize-problems-update/",
     "source": {
-      "name": "The Conversation Africa"
+      "name": "Claymath.org"
     },
-    "publishedAt": "2026-11-06T13:22:49Z"
+    "publishedAt": "2026-12-05T01:15:34Z"
   },
   {
-    "title": "‘Mathematics is more than a mechanical process’ — why I think the field will survive OpenAI’s disruption",
-    "description": "Artificial intelligence could take the field into new territory, but researchers must create the rules and institutions that keep humans at its centre.",
-    "url": "https://www.nature.com/articles/d41586-026-03622-x",
+    "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+    "description": "OpenAI says an AI model has overturned a longstanding conjecture in topology, closing a century-old saga if the results are verified.",
+    "url": "https://www.nature.com/articles/d41586-026-03994-0",
     "source": {
       "name": "Nature.com"
     },
-    "publishedAt": "2026-11-06T00:00:00Z"
+    "publishedAt": "2026-12-05T00:00:00Z"
   },
   {
-    "title": "Axiom Math wants to keep AI slop out of mathematics | TechCrunch",
-    "description": "As AI floods math with unchecked proofs, Axiom Math is betting on verification. The startup’s AI agents just formally verified the Stacks Project, one of the field’s biggest libraries.",
-    "url": "https://techcrunch.com/2026/11/05/axiom-math-wants-to-keep-ai-slop-out-of-mathematics/",
+    "title": "Following the “Mathocalypse,” Mathematicians Consider the Future",
+    "description": "A panel discussion at MIT explored AI’s implications for mathematical discovery and the people who make it their profession.\nThe post Following the “Mathocalypse,” Mathematicians Consider the Future appeared first on The Good Men Project.",
+    "url": "https://goodmenproject.com/featured-content/following-the-mathocalypse-mathematicians-consider-the-future/",
     "source": {
-      "name": "TechCrunch"
+      "name": "The Good Men Project"
     },
-    "publishedAt": "2026-11-05T16:27:24Z"
+    "publishedAt": "2026-12-04T01:00:13Z"
   },
   {
-    "title": "The Year Math Changed Forever",
-    "description": "\"A.I. is solving problems that stumped the field for decades. Mathematicians look to Terence Tao for guidance on their altered world.\"",
-    "url": "https://longreads.com/2026/11/03/terence-tao-navier-stokes-ai-math-millenium-prize/",
-    "source": {
-      "name": "Longreads.com"
-    },
-    "publishedAt": "2026-11-03T17:38:41Z"
-  },
-  {
-    "title": "Collaborative retreat: New developments in the theory of zeta functions",
-    "description": "Edgar Assing, Valentin Blomer, and Farrell Brumley are organizing an event at the Hausdorff Center in Bonn on Jan 11-15 to discuss recent developments regarding the Riemann zeta function and allied functions. From the announcement: “This includes in particula…",
-    "url": "https://terrytao.wordpress.com/2026/10/30/collaborative-retreat-new-developments-in-the-theory-of-zeta-functions/",
+    "title": "Even more of my interviews and talks",
+    "description": "“Terence Tao’s Math(s) Essentials“, Brady Haran, Numberphile, November 9, 2026. “Terence Tao on Proof, Beauty, and the Future of Mathematics“, Tyler Cowen, Conversations with Tyler, November 11, 2026. “Math 2.0“, interview with Julien Crockett, Los Angeles Re…",
+    "url": "https://terrytao.wordpress.com/2026/12/02/even-more-of-my-interviews-and-talks/",
     "source": {
       "name": "Wordpress.com"
     },
-    "publishedAt": "2026-10-30T15:02:45Z"
+    "publishedAt": "2026-12-02T23:04:27Z"
+  },
+  {
+    "title": "Claude-Assisted Proof of the Riemann Hypothesis Leaves Clay Institute Weighing Its $1 Million Prize for AI Era",
+    "description": "An Anthropic employee says he developed a proof of the Riemann hypothesis with Claude. Computer checks have validated the formal proof, but mathematicians have not yet fully understood it.",
+    "url": "https://www.ibtimes.com.au/ai-assisted-riemann-hypothesis-proof-prize-review-1879703",
+    "source": {
+      "name": "Ibtimes.com.au"
+    },
+    "publishedAt": "2026-12-02T17:37:28Z"
+  },
+  {
+    "title": "Institute unsure AI-assisted mathematician can claim $1m prize",
+    "description": "Levent Alpöge cracked one of maths' oldest problems, the Riemann hypothesis - but only with the help of Anthropic's Claude.",
+    "url": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo",
+    "source": {
+      "name": "BBC News"
+    },
+    "publishedAt": "2026-12-02T07:15:18Z"
+  },
+  {
+    "title": "Teaching math with 'elegant minimalism'",
+    "description": "Six Math Essentials by Terence Tao.\nA Fields medallist, Tao believes a deeper understanding of mathematics can help readers understand the world more broadly. (Flagship’s Prashant concurs.)\nIn this book, he seeks to explain six concepts: “Each is described wi…",
+    "url": "https://biztoc.com/x/ca1dbc159b8ea146",
+    "source": {
+      "name": "Biztoc.com"
+    },
+    "publishedAt": "2026-12-01T16:46:47Z"
+  },
+  {
+    "title": "AI's 'mathocalypse': Is artificial intelligence ending the era of human mathematics?",
+    "description": "AI's rapid advances in solving longstanding mathematical problems have sparked fears of a 'mathocalypse', raising questions about the future of human mathematicians and research careers. But experts argue that mathematical insight, original thinking and the a…",
+    "url": "https://m.economictimes.com/opinion/et-commentary/ais-mathocalypse-is-artificial-intelligence-ending-the-era-of-human-mathematics/articleshow/136231072.cms",
+    "source": {
+      "name": "Economictimes.com"
+    },
+    "publishedAt": "2026-11-27T18:11:02Z"
+  },
+  {
+    "title": "Is a proof enough if it isn't beautiful?",
+    "description": "AI may be able to solve the hardest mathematical problems, but can it replicate the beauty, joy and creativity of human discovery?",
+    "url": "https://www.livemint.com/opinion/online-views/is-a-proof-enough-if-it-isnt-beautiful-11795710140727.html",
+    "source": {
+      "name": "Livemint"
+    },
+    "publishedAt": "2026-11-26T17:34:51Z"
+  },
+  {
+    "title": "Des centaines de problèmes résolus par l’IA : une menace pour l’avenir des mathématiques ?",
+    "description": "En 2026, des modèles d’intelligence artificielle ont résolu des centaines de problèmes mathématiques ouverts, dont l’équation de Navier-Stokes. Plusieurs médaillés Fields redoutent qu’une production automatisée ne fragilise la recherche.",
+    "url": "https://theconversation.com/des-centaines-de-problemes-resolus-par-lia-une-menace-pour-lavenir-des-mathematiques-297425",
+    "source": {
+      "name": "The Conversation Africa"
+    },
+    "publishedAt": "2026-11-26T13:43:09Z"
   }
 ]
