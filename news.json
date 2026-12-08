@@ -1,5 +1,14 @@
 [
   {
+    "title": "How Will We Understand AI-Generated Math Proofs?",
+    "description": "What happens now that the Riemann hypothesis has allegedly been proven by Claude and Anthropic mathematics researcher Levent Alpöge? Two academics writing in the Boston Review note that Alpöge's proof — or \"Claude's proof\"? — \"does not adopt any of the profes…",
+    "url": "https://science.slashdot.org/story/26/12/07/011201/how-will-we-understand-ai-generated-math-proofs",
+    "source": {
+      "name": "Slashdot.org"
+    },
+    "publishedAt": "2026-12-07T01:03:00Z"
+  },
+  {
     "title": "When AI helps solve a $1 million math problem, who gets the prize?",
     "description": "The Clay Institute isn't sure who deserves the credit for solving a $1 million math question.\nlucadp/Getty Images\nThe Riemann Hypothesis carries a $1 million prize.\nLast month, it was solved by a mathematician using AI.\nNow, the organization behind the prize …",
     "url": "https://biztoc.com/x/a9cc6b511cd77699",
@@ -36,15 +45,6 @@
     "publishedAt": "2026-12-05T00:00:00Z"
   },
   {
-    "title": "Following the “Mathocalypse,” Mathematicians Consider the Future",
-    "description": "A panel discussion at MIT explored AI’s implications for mathematical discovery and the people who make it their profession.\nThe post Following the “Mathocalypse,” Mathematicians Consider the Future appeared first on The Good Men Project.",
-    "url": "https://goodmenproject.com/featured-content/following-the-mathocalypse-mathematicians-consider-the-future/",
-    "source": {
-      "name": "The Good Men Project"
-    },
-    "publishedAt": "2026-12-04T01:00:13Z"
-  },
-  {
     "title": "Even more of my interviews and talks",
     "description": "“Terence Tao’s Math(s) Essentials“, Brady Haran, Numberphile, November 9, 2026. “Terence Tao on Proof, Beauty, and the Future of Mathematics“, Tyler Cowen, Conversations with Tyler, November 11, 2026. “Math 2.0“, interview with Julien Crockett, Los Angeles Re…",
     "url": "https://terrytao.wordpress.com/2026/12/02/even-more-of-my-interviews-and-talks/",
@@ -61,6 +61,15 @@
       "name": "Ibtimes.com.au"
     },
     "publishedAt": "2026-12-02T17:37:28Z"
+  },
+  {
+    "title": "The Happiest Mathematician in the World",
+    "description": "Ten years ago, during a midlife crisis, mathematician Kevin Buzzard bet his career on doing math with machines. Now that AI is upending his field, he can’t wait to see what happens next.",
+    "url": "https://nymag.com/intelligencer/article/kevin-buzzard-lean-math-ai-profile.html",
+    "source": {
+      "name": "New York Magazine"
+    },
+    "publishedAt": "2026-12-02T10:00:06Z"
   },
   {
     "title": "Institute unsure AI-assisted mathematician can claim $1m prize",
@@ -97,14 +106,5 @@
       "name": "Livemint"
     },
     "publishedAt": "2026-11-26T17:34:51Z"
-  },
-  {
-    "title": "Des centaines de problèmes résolus par l’IA : une menace pour l’avenir des mathématiques ?",
-    "description": "En 2026, des modèles d’intelligence artificielle ont résolu des centaines de problèmes mathématiques ouverts, dont l’équation de Navier-Stokes. Plusieurs médaillés Fields redoutent qu’une production automatisée ne fragilise la recherche.",
-    "url": "https://theconversation.com/des-centaines-de-problemes-resolus-par-lia-une-menace-pour-lavenir-des-mathematiques-297425",
-    "source": {
-      "name": "The Conversation Africa"
-    },
-    "publishedAt": "2026-11-26T13:43:09Z"
   }
 ]
