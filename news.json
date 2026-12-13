@@ -1,110 +1,110 @@
 [
   {
-    "title": "How Will We Understand AI-Generated Math Proofs?",
-    "description": "What happens now that the Riemann hypothesis has allegedly been proven by Claude and Anthropic mathematics researcher Levent Alpöge? Two academics writing in the Boston Review note that Alpöge's proof — or \"Claude's proof\"? — \"does not adopt any of the profes…",
-    "url": "https://science.slashdot.org/story/26/12/07/011201/how-will-we-understand-ai-generated-math-proofs",
+    "title": "The AI Avalanche Continues to Sweep Over Math",
+    "description": "Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory. The post The AI Avalanche Continues to Sweep Over Math first appeared on Quanta Magazine",
+    "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
     "source": {
-      "name": "Slashdot.org"
+      "name": "Quanta Magazine"
     },
-    "publishedAt": "2026-12-07T01:03:00Z"
+    "publishedAt": "2026-12-11T16:15:03Z"
   },
   {
-    "title": "When AI helps solve a $1 million math problem, who gets the prize?",
-    "description": "The Clay Institute isn't sure who deserves the credit for solving a $1 million math question.\nlucadp/Getty Images\nThe Riemann Hypothesis carries a $1 million prize.\nLast month, it was solved by a mathematician using AI.\nNow, the organization behind the prize …",
-    "url": "https://biztoc.com/x/a9cc6b511cd77699",
-    "source": {
-      "name": "Biztoc.com"
-    },
-    "publishedAt": "2026-12-05T10:08:31Z"
-  },
-  {
-    "title": "When AI helps solve a $1 million math problem, who gets the prize?",
-    "description": "A mathematician using AI solved the Riemann Hypothesis. Now, the group behind the promised prize money isn't sure who or what deserves the dough.",
-    "url": "https://www.businessinsider.com/ai-math-millennium-prize-money-riemann-hypothesis-claude-2026-12",
+    "title": "Terence Tao says AI is making things rough for grad students studying math",
+    "description": "Math students who entered graduate programs in one world, are exiting in another dominated by AI.",
+    "url": "https://www.businessinsider.com/ai-math-grad-students-terence-tao-university-careers-2026-12",
     "source": {
       "name": "Business Insider"
     },
-    "publishedAt": "2026-12-05T10:03:01Z"
+    "publishedAt": "2026-12-11T10:11:01Z"
   },
   {
-    "title": "Millennium Prize Problems Update",
-    "description": "The Millennium Prize Problems were unveiled by the Clay Mathematics Institute (CMI) at a meeting in Paris in 2000 to celebrate “The Universality of Mathematical Thought”. The Riemann Hypothesis was the most classical and compelling of these challenges. The an…",
-    "url": "https://www.claymath.org/news/millennium-prize-problems-update/",
-    "source": {
-      "name": "Claymath.org"
-    },
-    "publishedAt": "2026-12-05T01:15:34Z"
-  },
-  {
-    "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
-    "description": "OpenAI says an AI model has overturned a longstanding conjecture in topology, closing a century-old saga if the results are verified.",
-    "url": "https://www.nature.com/articles/d41586-026-03994-0",
+    "title": "Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes",
+    "description": "Artificial intelligence has torn through some of the toughest problems in mathematics — but there will always be questions left to answer.",
+    "url": "https://www.nature.com/articles/d41586-026-03914-2",
     "source": {
       "name": "Nature.com"
     },
-    "publishedAt": "2026-12-05T00:00:00Z"
+    "publishedAt": "2026-12-11T00:00:00Z"
   },
   {
-    "title": "Even more of my interviews and talks",
-    "description": "“Terence Tao’s Math(s) Essentials“, Brady Haran, Numberphile, November 9, 2026. “Terence Tao on Proof, Beauty, and the Future of Mathematics“, Tyler Cowen, Conversations with Tyler, November 11, 2026. “Math 2.0“, interview with Julien Crockett, Los Angeles Re…",
-    "url": "https://terrytao.wordpress.com/2026/12/02/even-more-of-my-interviews-and-talks/",
+    "title": "My trivial, but fun, new finding in number theory",
+    "description": "A cluster of 27 Gaussian primes joined by steps of √2, with a 24-step walk, apparently the longest known, and its link to the Gaussian moat problem.",
+    "url": "https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/",
     "source": {
-      "name": "Wordpress.com"
+      "name": "Garyrobinson.net"
     },
-    "publishedAt": "2026-12-02T23:04:27Z"
+    "publishedAt": "2026-12-09T23:23:06Z"
   },
   {
-    "title": "Claude-Assisted Proof of the Riemann Hypothesis Leaves Clay Institute Weighing Its $1 Million Prize for AI Era",
-    "description": "An Anthropic employee says he developed a proof of the Riemann hypothesis with Claude. Computer checks have validated the formal proof, but mathematicians have not yet fully understood it.",
-    "url": "https://www.ibtimes.com.au/ai-assisted-riemann-hypothesis-proof-prize-review-1879703",
+    "title": "Turkish mathematician claims AI breakthrough on decades-old problem",
+    "description": "With the help of Anthropic’s AI model Claude, a Turkish mathematician at the U.S.-based firm claims to have solved the long-standing “abc conjecture” and several other major math problems — a potential milestone for number theory if independently verified.",
+    "url": "https://www.hurriyetdailynews.com/turkish-mathematician-claims-ai-breakthrough-on-decades-old-problem-230336",
     "source": {
-      "name": "Ibtimes.com.au"
+      "name": "Hurriyet Daily News"
     },
-    "publishedAt": "2026-12-02T17:37:28Z"
+    "publishedAt": "2026-12-09T08:32:00Z"
   },
   {
-    "title": "The Happiest Mathematician in the World",
-    "description": "Ten years ago, during a midlife crisis, mathematician Kevin Buzzard bet his career on doing math with machines. Now that AI is upending his field, he can’t wait to see what happens next.",
-    "url": "https://nymag.com/intelligencer/article/kevin-buzzard-lean-math-ai-profile.html",
+    "title": "AI breakthroughs unsettle mathematics as researchers debate future of the discipline",
+    "description": "Artificial intelligence is revolutionizing mathematics by producing solutions to historical problems at unprecedented speeds. OpenAI recently revealed over 700 preprints claiming to solve over 300 major mathematical issues. This development has raised concern…",
+    "url": "https://timesofindia.indiatimes.com/technology/aiq/ai-breakthroughs-unsettle-mathematics-as-researchers-debate-future-of-the-discipline/articleshow/136564178.cms",
     "source": {
-      "name": "New York Magazine"
+      "name": "The Times of India"
     },
-    "publishedAt": "2026-12-02T10:00:06Z"
+    "publishedAt": "2026-12-09T04:01:16Z"
   },
   {
-    "title": "Institute unsure AI-assisted mathematician can claim $1m prize",
-    "description": "Levent Alpöge cracked one of maths' oldest problems, the Riemann hypothesis - but only with the help of Anthropic's Claude.",
-    "url": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo",
+    "title": "Mathematician claims Claude-assisted discovery of a Rosetta Stone for numbers",
+    "description": "Levent Alpöge says Claude helped with new number theory results, and the public files leave the proofs as placeholders.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "url": "https://cryptoslate.com/mathematician-claims-a-claude-assisted-proof-of-the-abc-conjecture/",
     "source": {
-      "name": "BBC News"
+      "name": "CryptoSlate"
     },
-    "publishedAt": "2026-12-02T07:15:18Z"
+    "publishedAt": "2026-12-08T18:00:35Z"
   },
   {
-    "title": "Teaching math with 'elegant minimalism'",
-    "description": "Six Math Essentials by Terence Tao.\nA Fields medallist, Tao believes a deeper understanding of mathematics can help readers understand the world more broadly. (Flagship’s Prashant concurs.)\nIn this book, he seeks to explain six concepts: “Each is described wi…",
-    "url": "https://biztoc.com/x/ca1dbc159b8ea146",
+    "title": "No, the Riemann hypothesis proof is not ‘alien math’",
+    "description": "Despite reports of “alien math” that no human understands, the math community’s lively efforts to make sense of the proof are already well underway",
+    "url": "https://www.scientificamerican.com/article/no-the-riemann-hypothesis-proof-is-not-alien-math/",
     "source": {
-      "name": "Biztoc.com"
+      "name": "Scientific American"
     },
-    "publishedAt": "2026-12-01T16:46:47Z"
+    "publishedAt": "2026-12-08T17:00:00Z"
   },
   {
-    "title": "AI's 'mathocalypse': Is artificial intelligence ending the era of human mathematics?",
-    "description": "AI's rapid advances in solving longstanding mathematical problems have sparked fears of a 'mathocalypse', raising questions about the future of human mathematicians and research careers. But experts argue that mathematical insight, original thinking and the a…",
-    "url": "https://m.economictimes.com/opinion/et-commentary/ais-mathocalypse-is-artificial-intelligence-ending-the-era-of-human-mathematics/articleshow/136231072.cms",
+    "title": "Theorems, Proofs, and Primes",
+    "description": "We’re flooded with announcements about AI producing new results in math. A number of long-standing problems have been solved, some of them more than a century old. There have also been plenty of rumors about other mathematical problems that might have been so…",
+    "url": "https://www.oreilly.com/radar/theorems-proofs-and-primes/",
     "source": {
-      "name": "Economictimes.com"
+      "name": "Oreilly.com"
     },
-    "publishedAt": "2026-11-27T18:11:02Z"
+    "publishedAt": "2026-12-08T16:54:39Z"
   },
   {
-    "title": "Is a proof enough if it isn't beautiful?",
-    "description": "AI may be able to solve the hardest mathematical problems, but can it replicate the beauty, joy and creativity of human discovery?",
-    "url": "https://www.livemint.com/opinion/online-views/is-a-proof-enough-if-it-isnt-beautiful-11795710140727.html",
+    "title": "'The world will never be the same': Mathematicians shaken by AI-powered breakthrough claim",
+    "description": "Mathematicians flooded X with reactions Monday after Anthropic mathematician Levent Alpöge announced that he and a colleague, working \"heavily heavily\" with Claude, had proved the abc conjecture and a long list of other famous problems in number theory.Some a…",
+    "url": "https://www.rawstory.com/number-theory/",
     "source": {
-      "name": "Livemint"
+      "name": "Raw Story"
     },
-    "publishedAt": "2026-11-26T17:34:51Z"
+    "publishedAt": "2026-12-08T11:17:11Z"
+  },
+  {
+    "title": "Anthropic mathematician says he and Claude proved the Riemann hypothesis",
+    "description": "‘I believe I have, working with Claude, discovered a proof of the Riemann Hypothesis,’ says Anthropic’s Levent Alpöge.",
+    "url": "https://thenextweb.com/news/anthropic-alpoge-claude-riemann-hypothesis-proof-lean",
+    "source": {
+      "name": "The Next Web"
+    },
+    "publishedAt": "2026-11-21T13:22:36Z"
+  },
+  {
+    "title": "Anthropic mathematician claims to solve 167-year-old Riemann hypothesis with Claude: What is the $1 million maths puzzle",
+    "description": "An Anthropic mathematician has claimed to have developed a proof of the 167-year-old Riemann hypothesis with the help of the company's artificial",
+    "url": "https://timesofindia.indiatimes.com/world/us/anthropic-mathematician-claims-to-solve-167-year-old-riemann-hypothesis-with-claude-what-is-the-1-million-maths-puzzle/articleshow/136044031.cms",
+    "source": {
+      "name": "The Times of India"
+    },
+    "publishedAt": "2026-11-21T03:59:23Z"
   }
 ]
