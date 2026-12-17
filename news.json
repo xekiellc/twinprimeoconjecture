@@ -27,6 +27,15 @@
     "publishedAt": "2026-12-14T11:35:31Z"
   },
   {
+    "title": "AI now proves theorems, but only mathematicians can really explain them",
+    "description": "The pace of evolution was stunning. In July, AI cracked the International Mathematical Olympiad with a perfect score.",
+    "url": "https://timesofindia.indiatimes.com/science/ai-now-proves-theorems-but-only-mathematicians-can-really-explain-them/articleshow/136715339.cms",
+    "source": {
+      "name": "The Times of India"
+    },
+    "publishedAt": "2026-12-14T04:21:45Z"
+  },
+  {
     "title": "‘Alien genius’: OpenAI’s latest maths claims stun researchers",
     "description": "The firm's latest papers claim to solve famous problems in number theory using connections to computer science.",
     "url": "https://www.nature.com/articles/d41586-026-04079-8",
@@ -45,66 +54,57 @@
     "publishedAt": "2026-12-13T19:34:45Z"
   },
   {
-    "title": "OpenAI claims an AI proof of the abc conjecture: What is verified",
-    "description": "OpenAI has posted 12 math manuscripts from an unreleased internal model, including claimed proofs of the abc conjecture and an extended Riemann hypothesis. The Lean proofs for abc passed an independent check at MIT, but no mathematician has reviewed the paper…",
-    "url": "https://www.notebookcheck.net/OpenAI-claims-an-AI-proof-of-the-abc-conjecture-What-is-verified.1476883.0.html",
+    "title": "The AI Avalanche Continues to Sweep Over Math",
+    "description": "Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory. The post The AI Avalanche Continues to Sweep Over Math first appeared on Quanta Magazine",
+    "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
     "source": {
-      "name": "Notebookcheck.net"
+      "name": "Quanta Magazine"
     },
-    "publishedAt": "2026-12-13T14:00:00Z"
+    "publishedAt": "2026-12-11T16:15:03Z"
   },
   {
-    "title": "AI has come for mathematics. Game on!",
-    "description": "“Holy crap!” is how a colleague reacted to the Sept news about OpenAI solving a long-standing mathematics conjecture related to modelling the flow of",
-    "url": "https://timesofindia.indiatimes.com/toi-blogs/from-toi-print/ai-has-come-for-mathematics-game-on/articleshow/136685090.cms",
+    "title": "Terence Tao says AI is making things rough for grad students studying math",
+    "description": "Math students who entered graduate programs in one world, are exiting in another dominated by AI.",
+    "url": "https://www.businessinsider.com/ai-math-grad-students-terence-tao-university-careers-2026-12",
     "source": {
-      "name": "The Times of India"
+      "name": "Business Insider"
     },
-    "publishedAt": "2026-12-12T16:41:42Z"
+    "publishedAt": "2026-12-11T10:11:01Z"
   },
   {
-    "title": "AI upends mathematics as machines tackle problems once reserved for humans",
-    "description": "NEW YORK, Dec 12 : In May, an OpenAI model solved an 80-year-old mathematical puzzle known as the planar unit distance problem. In September, another model cracked the Navier-Stokes existence and smoothness problem, one of seven Millennium Prize Problems carr…",
-    "url": "https://www.channelnewsasia.com/business/ai-upends-mathematics-machines-tackle-problems-once-reserved-humans-6711951",
+    "title": "Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes",
+    "description": "Artificial intelligence has torn through some of the toughest problems in mathematics — but there will always be questions left to answer.",
+    "url": "https://www.nature.com/articles/d41586-026-03914-2",
     "source": {
-      "name": "CNA"
+      "name": "Nature.com"
     },
-    "publishedAt": "2026-12-12T11:03:05Z"
+    "publishedAt": "2026-12-11T00:00:00Z"
   },
   {
-    "title": "What is post-quantum cryptography and why are the NSA, Google, OpenAI, and all the big technology companies are asking for it now",
-    "description": "The NSA and companies including Google, Apple and OpenAI want organisations to move to post-quantum cryptography now, after AI models from OpenAI and Anthropic found weaknesses in some of the maths that protects internet traffic. Here's what post-quantum cryp…",
-    "url": "https://timesofindia.indiatimes.com/technology/tech-news/what-is-post-quantum-cryptography-and-why-are-the-nsa-google-openai-and-all-the-big-technology-companies-are-asking-for-it-now/articleshow/136613320.cms",
+    "title": "My trivial, but fun, new finding in number theory",
+    "description": "A cluster of 27 Gaussian primes joined by steps of √2, with a 24-step walk, apparently the longest known, and its link to the Gaussian moat problem.",
+    "url": "https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/",
     "source": {
-      "name": "The Times of India"
+      "name": "Garyrobinson.net"
     },
-    "publishedAt": "2026-12-10T09:04:26Z"
+    "publishedAt": "2026-12-09T23:23:06Z"
   },
   {
-    "title": "Show HN: Autoformalization Targets from Homotopy Theory",
-    "description": "While grand conjectures of number theory might have fallen - the homotopy groups of spheres provide a fertile proving ground for autoformalization efforts that is going to last much longer. Or is it?\n\nComments URL: https://news.ycombinator.com/item?id=5082077…",
-    "url": "https://spheres.konradvoelkel.com/lean/",
+    "title": "Turkish mathematician claims AI breakthrough on decades-old problem",
+    "description": "With the help of Anthropic’s AI model Claude, a Turkish mathematician at the U.S.-based firm claims to have solved the long-standing “abc conjecture” and several other major math problems — a potential milestone for number theory if independently verified.",
+    "url": "https://www.hurriyetdailynews.com/turkish-mathematician-claims-ai-breakthrough-on-decades-old-problem-230336",
     "source": {
-      "name": "Konradvoelkel.com"
+      "name": "Hurriyet Daily News"
     },
-    "publishedAt": "2026-12-09T10:16:38Z"
+    "publishedAt": "2026-12-09T08:32:00Z"
   },
   {
-    "title": "How to Change How We Teach Math After AI",
-    "description": "Is there a new geometric idea in the recent discoveries by AI ? BTW: My father was a professor of mathematics. He had spent the last two decades of his life working on a new text book to change how math should be taught where the silos of math would be unifie…",
-    "url": "https://www.nextbigfuture.com/2026/12/how-to-change-how-we-teach-math-after-ai.html",
+    "title": "Theorems, Proofs, and Primes",
+    "description": "We’re flooded with announcements about AI producing new results in math. A number of long-standing problems have been solved, some of them more than a century old. There have also been plenty of rumors about other mathematical problems that might have been so…",
+    "url": "https://www.oreilly.com/radar/theorems-proofs-and-primes/",
     "source": {
-      "name": "Next Big Future"
+      "name": "Oreilly.com"
     },
-    "publishedAt": "2026-12-08T16:19:35Z"
-  },
-  {
-    "title": "Even more of my interviews and talks",
-    "description": "“Terence Tao’s Math(s) Essentials“, Brady Haran, Numberphile, November 9, 2026. “Terence Tao on Proof, Beauty, and the Future of Mathematics“, Tyler Cowen, Conversations with Tyler, November 11, 2026. “Math 2.0“, interview with Julien Crockett, Los Angeles Re…",
-    "url": "https://terrytao.wordpress.com/2026/12/02/even-more-of-my-interviews-and-talks/",
-    "source": {
-      "name": "Wordpress.com"
-    },
-    "publishedAt": "2026-12-02T23:04:27Z"
+    "publishedAt": "2026-12-08T16:54:39Z"
   }
 ]
