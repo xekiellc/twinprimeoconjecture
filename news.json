@@ -18,6 +18,24 @@
     "publishedAt": "2026-12-16T14:12:45Z"
   },
   {
+    "title": "AI is helping solve famous ‘Millennium’ math problems – but what are these problems and why do they matter?",
+    "description": "Solving a Millennium Prize Problem isn’t just about writing up a proof and calling it a day – each solution will lead to new questions, applications and areas of mathematics.",
+    "url": "https://theconversation.com/ai-is-helping-solve-famous-millennium-math-problems-but-what-are-these-problems-and-why-do-they-matter-293923",
+    "source": {
+      "name": "The Conversation Africa"
+    },
+    "publishedAt": "2026-12-16T13:42:01Z"
+  },
+  {
+    "title": "OpenAI Solves Beal's Conjecture, the $1 Million Math Prize Problem",
+    "description": "joshuark shares a report from OfficeChai: OpenAI's run of headline-grabbing math results now includes one of the best-known unsolved problems in number theory. On December 14, the company added four new manuscripts to its public openai/math repository on GitH…",
+    "url": "https://science.slashdot.org/story/26/12/16/018248/openai-solves-beals-conjecture-the-1-million-math-prize-problem",
+    "source": {
+      "name": "Slashdot.org"
+    },
+    "publishedAt": "2026-12-16T11:00:00Z"
+  },
+  {
     "title": "We Need a Platform for AI-Assisted Mathematical Collaboration",
     "description": "In late November, the Chinese mathematical community launched \"Goldbach Research,\" a platform where hundreds of AI agents prove Lean-verified lemmas toward the Goldbach conjecture. I describe how it works and argue that AI-driven mathematics calls for coopera…",
     "url": "https://proofsandprompts.com/2026/12/14/we-need-a-platform-for-ai-assisted-mathematical-collaboration/",
@@ -45,66 +63,48 @@
     "publishedAt": "2026-12-14T04:21:45Z"
   },
   {
-    "title": "‘Alien genius’: OpenAI’s latest maths claims stun researchers",
-    "description": "The firm's latest papers claim to solve famous problems in number theory using connections to computer science.",
-    "url": "https://www.nature.com/articles/d41586-026-04079-8",
+    "title": "OpenAI claims an AI proof of the abc conjecture: What is verified",
+    "description": "OpenAI has posted 12 math manuscripts from an unreleased internal model, including claimed proofs of the abc conjecture and an extended Riemann hypothesis. The Lean proofs for abc passed an independent check at MIT, but no mathematician has reviewed the paper…",
+    "url": "https://www.notebookcheck.net/OpenAI-claims-an-AI-proof-of-the-abc-conjecture-What-is-verified.1476883.0.html",
     "source": {
-      "name": "Nature.com"
+      "name": "Notebookcheck.net"
     },
-    "publishedAt": "2026-12-14T00:00:00Z"
+    "publishedAt": "2026-12-13T14:00:00Z"
   },
   {
-    "title": "Terence Tao says humanity is no longer the center of the intellectual universe",
-    "description": "Terence Tao said human intelligence is rapidly being usurped by artificial intelligence.",
-    "url": "https://www.businessinsider.com/terence-tao-ai-changes-philosophy-humans-2026-12",
+    "title": "AI upends mathematics as machines tackle problems once reserved for humans",
+    "description": "NEW YORK, Dec 12 : In May, an OpenAI model solved an 80-year-old mathematical puzzle known as the planar unit distance problem. In September, another model cracked the Navier-Stokes existence and smoothness problem, one of seven Millennium Prize Problems carr…",
+    "url": "https://www.channelnewsasia.com/business/ai-upends-mathematics-machines-tackle-problems-once-reserved-humans-6711951",
+    "source": {
+      "name": "CNA"
+    },
+    "publishedAt": "2026-12-12T11:03:05Z"
+  },
+  {
+    "title": "Terence Tao says AI is making things rough for grad students studying math",
+    "description": "Math students who entered graduate programs in one world, are exiting in another dominated by AI.",
+    "url": "https://www.businessinsider.com/ai-math-grad-students-terence-tao-university-careers-2026-12",
     "source": {
       "name": "Business Insider"
     },
-    "publishedAt": "2026-12-13T19:34:45Z"
+    "publishedAt": "2026-12-11T10:11:01Z"
   },
   {
-    "title": "The AI Avalanche Continues to Sweep Over Math",
-    "description": "Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory. The post The AI Avalanche Continues to Sweep Over Math first appeared on Quanta Magazine",
-    "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+    "title": "Show HN: Autoformalization Targets from Homotopy Theory",
+    "description": "While grand conjectures of number theory might have fallen - the homotopy groups of spheres provide a fertile proving ground for autoformalization efforts that is going to last much longer. Or is it?\n\nComments URL: https://news.ycombinator.com/item?id=5082077…",
+    "url": "https://spheres.konradvoelkel.com/lean/",
     "source": {
-      "name": "Quanta Magazine"
+      "name": "Konradvoelkel.com"
     },
-    "publishedAt": "2026-12-11T16:15:03Z"
+    "publishedAt": "2026-12-09T10:16:38Z"
   },
   {
-    "title": "Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes",
-    "description": "Artificial intelligence has torn through some of the toughest problems in mathematics — but there will always be questions left to answer.",
-    "url": "https://www.nature.com/articles/d41586-026-03914-2",
+    "title": "How to Change How We Teach Math After AI",
+    "description": "Is there a new geometric idea in the recent discoveries by AI ? BTW: My father was a professor of mathematics. He had spent the last two decades of his life working on a new text book to change how math should be taught where the silos of math would be unifie…",
+    "url": "https://www.nextbigfuture.com/2026/12/how-to-change-how-we-teach-math-after-ai.html",
     "source": {
-      "name": "Nature.com"
+      "name": "Next Big Future"
     },
-    "publishedAt": "2026-12-11T00:00:00Z"
-  },
-  {
-    "title": "Turkish mathematician claims AI breakthrough on decades-old problem",
-    "description": "With the help of Anthropic’s AI model Claude, a Turkish mathematician at the U.S.-based firm claims to have solved the long-standing “abc conjecture” and several other major math problems — a potential milestone for number theory if independently verified.",
-    "url": "https://www.hurriyetdailynews.com/turkish-mathematician-claims-ai-breakthrough-on-decades-old-problem-230336",
-    "source": {
-      "name": "Hurriyet Daily News"
-    },
-    "publishedAt": "2026-12-09T08:32:00Z"
-  },
-  {
-    "title": "Theorems, Proofs, and Primes",
-    "description": "We’re flooded with announcements about AI producing new results in math. A number of long-standing problems have been solved, some of them more than a century old. There have also been plenty of rumors about other mathematical problems that might have been so…",
-    "url": "https://www.oreilly.com/radar/theorems-proofs-and-primes/",
-    "source": {
-      "name": "Oreilly.com"
-    },
-    "publishedAt": "2026-12-08T16:54:39Z"
-  },
-  {
-    "title": "Even more of my interviews and talks",
-    "description": "“Terence Tao’s Math(s) Essentials“, Brady Haran, Numberphile, November 9, 2026. “Terence Tao on Proof, Beauty, and the Future of Mathematics“, Tyler Cowen, Conversations with Tyler, November 11, 2026. “Math 2.0“, interview with Julien Crockett, Los Angeles Re…",
-    "url": "https://terrytao.wordpress.com/2026/12/02/even-more-of-my-interviews-and-talks/",
-    "source": {
-      "name": "Wordpress.com"
-    },
-    "publishedAt": "2026-12-02T23:04:27Z"
+    "publishedAt": "2026-12-08T16:19:35Z"
   }
 ]
