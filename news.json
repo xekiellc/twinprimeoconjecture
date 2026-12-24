@@ -1,5 +1,41 @@
 [
   {
+    "title": "Mathematicians challenge OpenAI to show its receipts",
+    "description": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even giv…",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+    "source": {
+      "name": "The Verge"
+    },
+    "publishedAt": "2026-12-22T19:54:24Z"
+  },
+  {
+    "title": "How 2026 changed math forever",
+    "description": "The craziest year in the field’s five-millennium history is finally over—what’s next?",
+    "url": "https://www.scientificamerican.com/article/how-2026-changed-math-forever/",
+    "source": {
+      "name": "Scientific American"
+    },
+    "publishedAt": "2026-12-22T11:00:00Z"
+  },
+  {
+    "title": "Math and the AI Avalanche",
+    "description": "Math looks nothing like it did a year ago. The field is reorienting, and so are the lives and careers that make up the math community. On this episode of The Quanta Podcast, host Samir Patel speaks with writer Konstantin Kakaes, who has been reporting for Qua…",
+    "url": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
+    "source": {
+      "name": "Quanta Magazine"
+    },
+    "publishedAt": "2026-12-22T11:00:00Z"
+  },
+  {
+    "title": "National Mathematics Day 2026: Why India celebrates Ramanujan's legacy",
+    "description": "India celebrates National Mathematics Day annually on Dec 22 to mark Srinivasa Ramanujan's birth anniversary, who made extraordinary contributions to mathematics",
+    "url": "https://www.business-standard.com/india-news/national-mathematics-day-2026-who-is-srinivasa-ramanujan-check-details-nc-126122200362_1.html",
+    "source": {
+      "name": "Business Standard"
+    },
+    "publishedAt": "2026-12-22T07:06:14Z"
+  },
+  {
     "title": "‘Mathocalypse’ 2026: frontier AI labs must follow the norms of science",
     "description": "Advanced AI models have transformed mathematics. As AI firms extend their focus to the physical sciences, they must be more transparent about their processes and give credit where it is due.",
     "url": "https://www.nature.com/articles/d41586-026-03980-6",
@@ -9,102 +45,66 @@
     "publishedAt": "2026-12-22T00:00:00Z"
   },
   {
-    "title": "Online safety: Cyber-attackers are no longer picking locks but lifting the door itself—here's how to take precautions",
-    "description": "Ageing digital systems are vulnerable as more advanced computation breaks the hardest of codes. Individuals and firms need to revisit the fundamentals of their security. Here's what's needed.",
-    "url": "https://www.livemint.com/opinion/online-views/online-safety-cyber-attackers-are-not-picking-locks-but-lifting-the-door-itself-how-to-take-precautions-11797623968867.html",
+    "title": "math-rep added to PyPI",
+    "description": "A local-first math and science problem solver: a local language model reads the problem, SymPy and SciPy verify every step, and nothing leaves your machine.",
+    "url": "https://pypi.org/project/math-rep/",
     "source": {
-      "name": "Livemint"
+      "name": "Pypi.org"
     },
-    "publishedAt": "2026-12-21T10:30:29Z"
+    "publishedAt": "2026-12-20T23:16:26Z"
   },
   {
-    "title": "‘Dumping carcasses of raw meat onto our table’: what happened to mathematics in 2026",
-    "description": "In 2026, mathematicians were overwhelmed with a barely conceivable avalanche of AI-powered discoveries.",
-    "url": "https://theconversation.com/dumping-carcasses-of-raw-meat-onto-our-table-what-happened-to-mathematics-in-2026-299094",
+    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+    "description": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rap…",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
     "source": {
-      "name": "The Conversation Africa"
+      "name": "The Verge"
     },
-    "publishedAt": "2026-12-20T19:08:52Z"
+    "publishedAt": "2026-12-20T11:59:15Z"
   },
   {
-    "title": "OpenAI claims another million-dollar math problem",
-    "description": "OpenAI said it solved the Birch and Swinnerton-Dyer conjecture, one of math's seven Millennium Problems.",
-    "url": "https://www.businessinsider.com/openai-math-millennium-problem-2026-12",
+    "title": "Terence Tao says humanity is no longer the center of the intellectual universe",
+    "description": "Terence Tao said human intelligence is rapidly being usurped by artificial intelligence.",
+    "url": "https://www.businessinsider.com/terence-tao-ai-changes-philosophy-humans-2026-12",
     "source": {
       "name": "Business Insider"
     },
-    "publishedAt": "2026-12-20T18:13:04Z"
+    "publishedAt": "2026-12-13T19:34:45Z"
   },
   {
-    "title": "Birch and Swinnerton-Dyer Millenial Problem Solved by OpenAI",
-    "description": "OpenAI claims its unreleased AI solved a 60-year-old, $1 MILLION Millennium Prize problem on elliptic curves. It’s OpenAI’s 2nd claimed $1 MILLION math solution in 4 days, after the Beal conjecture on Tuesday. The problem links how many fraction solutions an …",
-    "url": "https://www.nextbigfuture.com/2026/12/birch-and-swinnerton-dyer-millenial-problem-solved-by-openai.html",
+    "title": "Lean is cool, but have you heard of Dafny?",
+    "description": "Lean gets the headlines for AI math. But if what you want is \"make sure the code the agent wrote does what it says on the tin\", Dafny has been doing that for over a decade, and LLMs are much better at it.",
+    "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+    "source": {
+      "name": "Github.io"
+    },
+    "publishedAt": "2026-12-11T17:42:32Z"
+  },
+  {
+    "title": "Terence Tao says AI is making things rough for grad students studying math",
+    "description": "Math students who entered graduate programs in one world, are exiting in another dominated by AI.",
+    "url": "https://www.businessinsider.com/ai-math-grad-students-terence-tao-university-careers-2026-12",
+    "source": {
+      "name": "Business Insider"
+    },
+    "publishedAt": "2026-12-11T10:11:01Z"
+  },
+  {
+    "title": "Show HN: Autoformalization Targets from Homotopy Theory",
+    "description": "While grand conjectures of number theory might have fallen - the homotopy groups of spheres provide a fertile proving ground for autoformalization efforts that is going to last much longer. Or is it?\n\nComments URL: https://news.ycombinator.com/item?id=5082077…",
+    "url": "https://spheres.konradvoelkel.com/lean/",
+    "source": {
+      "name": "Konradvoelkel.com"
+    },
+    "publishedAt": "2026-12-09T10:16:38Z"
+  },
+  {
+    "title": "How to Change How We Teach Math After AI",
+    "description": "Is there a new geometric idea in the recent discoveries by AI ? BTW: My father was a professor of mathematics. He had spent the last two decades of his life working on a new text book to change how math should be taught where the silos of math would be unifie…",
+    "url": "https://www.nextbigfuture.com/2026/12/how-to-change-how-we-teach-math-after-ai.html",
     "source": {
       "name": "Next Big Future"
     },
-    "publishedAt": "2026-12-20T15:36:42Z"
-  },
-  {
-    "title": "AI is solving math's hardest problems. The math nerds want receipts.",
-    "description": "In this Saturday edition of Business Insider Today, we're talking about leading mathematicians' beef with AI researchers.",
-    "url": "https://www.businessinsider.com/bi-today-saturday-newsletter-math-nerds-ai-problems-2026-12",
-    "source": {
-      "name": "Business Insider"
-    },
-    "publishedAt": "2026-12-19T11:45:01Z"
-  },
-  {
-    "title": "A Mathematician on “the End of Math”",
-    "description": "Joshua Rothman interviews Daniel Rockmore about how artificial intelligence is transforming the field—but not necessarily in the ways we might think.",
-    "url": "https://www.newyorker.com/news/q-and-a/a-mathematician-on-the-end-of-math",
-    "source": {
-      "name": "The New Yorker"
-    },
-    "publishedAt": "2026-12-18T11:00:00Z"
-  },
-  {
-    "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-    "description": "Comments",
-    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-    "source": {
-      "name": "Mit.edu"
-    },
-    "publishedAt": "2026-12-16T19:15:05Z"
-  },
-  {
-    "title": "AI is helping solve famous ‘Millennium’ math problems – but what are these problems and why do they matter?",
-    "description": "Solving a Millennium Prize Problem isn’t just about writing up a proof and calling it a day – each solution will lead to new questions, applications and areas of mathematics.",
-    "url": "https://theconversation.com/ai-is-helping-solve-famous-millennium-math-problems-but-what-are-these-problems-and-why-do-they-matter-293923",
-    "source": {
-      "name": "The Conversation Africa"
-    },
-    "publishedAt": "2026-12-16T13:42:01Z"
-  },
-  {
-    "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
-    "description": "Mohammed AlQuraishi lived through the AI apocalypse in structural biology. He shares his thoughts on interpretability, the frontier, and what it means to do science in this new world. The post A Protein-Folding Expert Would Like a Word With Mathematicians fir…",
-    "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
-    "source": {
-      "name": "Quanta Magazine"
-    },
-    "publishedAt": "2026-12-14T14:50:19Z"
-  },
-  {
-    "title": "The AI Avalanche Continues to Sweep Over Math",
-    "description": "Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory. The post The AI Avalanche Continues to Sweep Over Math first appeared on Quanta Magazine",
-    "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
-    "source": {
-      "name": "Quanta Magazine"
-    },
-    "publishedAt": "2026-12-11T16:15:03Z"
-  },
-  {
-    "title": "Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes",
-    "description": "Artificial intelligence has torn through some of the toughest problems in mathematics — but there will always be questions left to answer.",
-    "url": "https://www.nature.com/articles/d41586-026-03914-2",
-    "source": {
-      "name": "Nature.com"
-    },
-    "publishedAt": "2026-12-11T00:00:00Z"
+    "publishedAt": "2026-12-08T16:19:35Z"
   }
 ]
