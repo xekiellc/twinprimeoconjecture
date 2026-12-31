@@ -1,110 +1,110 @@
 [
   {
-    "title": "Show HN: ProvenChance, A new Lean library for randomized algorithms",
-    "description": "ProvenChance is a Lean 4 library for randomized algorithms. It proves what those algorithms are supposed to do and it ties those proofs to the code that actually runs. You write an algorithm as a L...",
-    "url": "https://github.com/facebookresearch/ProvenChance",
-    "source": {
-      "name": "Github.com"
-    },
-    "publishedAt": "2026-12-30T03:04:51Z"
-  },
-  {
-    "title": "AI-assisted proof claims to settle part of math’s grand unified theory, the Langlands program",
-    "description": "An anonymous author who reportedly used artificial intelligence today posted to GitHub what is claimed to be a proof of a major part of the Langlands program, a set of conjectures dating back to the 1960s that is often referred to as the grand unified theory …",
-    "url": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/",
-    "source": {
-      "name": "SiliconANGLE News"
-    },
-    "publishedAt": "2026-12-29T23:10:52Z"
-  },
-  {
-    "title": "Was math’s ‘grand unified theory’ just solved by AI?",
-    "description": "An anonymous AI-using researcher just gave mathematicians a late Christmas gift: 18 million lines of code purportedly making a major step toward solving the Langlands program",
-    "url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/",
+    "title": "What happened to AI that made it so good at math this year?",
+    "description": "As AI has dazzled and terrified mathematicians around the world this year, a machine-learning technique called reinforcement learning has emerged as the most likely culprit for the technology’s astonishing improvement",
+    "url": "https://www.scientificamerican.com/article/what-happened-to-ai-that-made-it-so-good-at-math-this-year/",
     "source": {
       "name": "Scientific American"
     },
-    "publishedAt": "2026-12-29T15:15:00Z"
+    "publishedAt": "2026-12-30T12:00:00Z"
   },
   {
-    "title": "Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis",
-    "description": "Contribute to constantterm/gln development by creating an account on GitHub.",
-    "url": "https://github.com/constantterm/gln",
-    "source": {
-      "name": "Github.com"
-    },
-    "publishedAt": "2026-12-29T11:58:22Z"
-  },
-  {
-    "title": "Math Drama Is Officially the Sexiest Drama",
-    "description": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
-    "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
-    "source": {
-      "name": "Wired"
-    },
-    "publishedAt": "2026-12-28T11:00:00Z"
-  },
-  {
-    "title": "Born on Christmas Day: The Three Laws of AI in Cybersecurity.",
-    "description": "Hi folks, and for those who celebrate it today – Merry Christmas! Today I’ve a longer-than-usual read for you – on AI, Asimov, and a few ideas of mine regarding an adaptation of the latter’s Three Laws of Robotics for the age of actual artificial intelligence…",
-    "url": "https://eugene.kaspersky.com/2026/12/28/born-on-christmas-day-the-three-laws-of-ai-in-cybersecurity/",
-    "source": {
-      "name": "Kaspersky.com"
-    },
-    "publishedAt": "2026-12-28T07:53:04Z"
-  },
-  {
-    "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
-    "description": "After more than 165 years, one of mathematics’ most famous unsolved problems may finally have met its match. Mathematician Levent Alpöge has used AI to produce a claimed proof of the generalized Riemann hypothesis, publishing it as more than 17 million lines …",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
-    "source": {
-      "name": "Science Daily"
-    },
-    "publishedAt": "2026-12-26T17:47:54Z"
-  },
-  {
-    "title": "Advent of 2026, Day 25 – T-SQL Math – Wishlist and 25 days of T-SQL Math",
-    "description": "In this Microsoft MSSQL T-SQL Math series: Dec 01: Fibonacci sequence Dec 02: Factorial numbers Dec 03: Prime numbers Dec 04: Prime factorization Dec 05: Greatest Common Divisor (GCD) and Least Common Multiple (LCM) in T-SQL Dec 06: Monte Carlo…Read more ›\n\n\n…",
-    "url": "https://www.r-bloggers.com/2026/12/advent-of-2026-day-25-t-sql-math-wishlist-and-25-days-of-t-sql-math/",
-    "source": {
-      "name": "R-bloggers.com"
-    },
-    "publishedAt": "2026-12-25T07:15:00Z"
-  },
-  {
-    "title": "OpenAI says its model helps solve another major math problem",
-    "description": "OpenAI said its model solved another major mathematics problem, the latest in a stream of advances to upend the field.\nA quarter-century ago, the Clay Mathematics Institute outlined seven unsolved problems.\nA Russian mathematician solved one in 2006 — the onl…",
-    "url": "https://biztoc.com/x/29bab111c9d907f2",
-    "source": {
-      "name": "Biztoc.com"
-    },
-    "publishedAt": "2026-12-24T22:30:15Z"
-  },
-  {
-    "title": "AI is solving math's hardest problems. The math nerds want receipts.",
-    "description": "In this Saturday edition of Business Insider Today, we're talking about leading mathematicians' beef with AI researchers.",
-    "url": "https://www.businessinsider.com/bi-today-saturday-newsletter-math-nerds-ai-problems-2026-12",
+    "title": "Mathematica creator says humans should be ‘a little bit embarrassed’ by AI’s math breakthroughs",
+    "description": "Stephen Wolfram says humans should've been able to solve some of the math breakthroughs that AI has helped achieve.",
+    "url": "https://www.businessinsider.com/stephen-wolfram-human-should-be-embarrassed-ai-math-breakthroughs-2026-12",
     "source": {
       "name": "Business Insider"
     },
-    "publishedAt": "2026-12-19T11:45:01Z"
+    "publishedAt": "2026-12-29T23:11:02Z"
   },
   {
-    "title": "The AI Avalanche Continues to Sweep Over Math",
-    "description": "Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory. The post The AI Avalanche Continues to Sweep Over Math first appeared on Quanta Magazine",
-    "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+    "title": "Factorization and Primality Testing",
+    "description": "\"About binomial theorems I'm teeming with a lot of news, With many cheerful facts about the square on the hypotenuse. \" - William S. Gilbert (The Pirates of Penzance, Act I) The question of divisibility is arguably the oldest problem in mathematics. Ancient p…",
+    "url": "https://post.rlsbb.cc/factorization-and-primality-testing/",
     "source": {
-      "name": "Quanta Magazine"
+      "name": "Rlsbb.cc"
     },
-    "publishedAt": "2026-12-11T16:15:03Z"
+    "publishedAt": "2026-12-26T04:25:25Z"
   },
   {
-    "title": "Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes",
-    "description": "Artificial intelligence has torn through some of the toughest problems in mathematics — but there will always be questions left to answer.",
-    "url": "https://www.nature.com/articles/d41586-026-03914-2",
+    "title": "Post-Millennium Problem 1",
+    "description": "I'll now start listing candidate post-millennium problems, one a day. Each is an updated version of one of the seven existing Millennium Prize Problems in mathematics. For each one, I'll start with a sketchy hand-wavy explanation that I hope even nonmathemati…",
+    "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+    "source": {
+      "name": "Wordpress.com"
+    },
+    "publishedAt": "2026-12-25T14:11:51Z"
+  },
+  {
+    "title": "AI boom could raise demand for skilled mathematicians, researchers say",
+    "description": "The growing use of artificial intelligence (AI) to tackle long-standing mathematical problems could increase the demand for experienced and skilled mathematicians, researchers have argued, stressing the need for greater investment in mathematical training.\n\"A…",
+    "url": "https://www.business-standard.com/technology/artificial-intelligence/ai-boom-could-raise-demand-for-skilled-mathematicians-researchers-say-126122500275_1.html",
+    "source": {
+      "name": "Business Standard"
+    },
+    "publishedAt": "2026-12-25T08:07:41Z"
+  },
+  {
+    "title": "The NSA Wants to Regulate Mathematical Research That Could Reveal Encryption Weaknesses",
+    "description": "Efforts to control research information are harmful and futile",
+    "url": "https://www.aclu.org/news/privacy-technology/nsa-regulation-of-ai",
+    "source": {
+      "name": "Aclu.org"
+    },
+    "publishedAt": "2026-12-23T16:38:03Z"
+  },
+  {
+    "title": "AI solves the Beal conjecture, a difficult generalization of Fermat’s last theorem",
+    "description": "The latest AI math achievement topples a problem that stood unsolved for more than 30 years",
+    "url": "https://www.scientificamerican.com/article/ai-solves-the-beal-conjecture-a-difficult-generalization-of-fermats-last-theorem/",
+    "source": {
+      "name": "Scientific American"
+    },
+    "publishedAt": "2026-12-23T11:30:00Z"
+  },
+  {
+    "title": "‘Mathocalypse’ 2026: frontier AI labs must follow the norms of science",
+    "description": "Advanced AI models have transformed mathematics. As AI firms extend their focus to the physical sciences, they must be more transparent about their processes and give credit where it is due.",
+    "url": "https://www.nature.com/articles/d41586-026-03980-6",
     "source": {
       "name": "Nature.com"
     },
-    "publishedAt": "2026-12-11T00:00:00Z"
+    "publishedAt": "2026-12-22T00:00:00Z"
+  },
+  {
+    "title": "‘Dumping carcasses of raw meat onto our table’: what happened to mathematics in 2026",
+    "description": "In 2026, mathematicians were overwhelmed with a barely conceivable avalanche of AI-powered discoveries.",
+    "url": "https://theconversation.com/dumping-carcasses-of-raw-meat-onto-our-table-what-happened-to-mathematics-in-2026-299094",
+    "source": {
+      "name": "The Conversation Africa"
+    },
+    "publishedAt": "2026-12-20T19:08:52Z"
+  },
+  {
+    "title": "Terence Tao says humanity is no longer the center of the intellectual universe",
+    "description": "Terence Tao said human intelligence is rapidly being usurped by artificial intelligence.",
+    "url": "https://www.businessinsider.com/terence-tao-ai-changes-philosophy-humans-2026-12",
+    "source": {
+      "name": "Business Insider"
+    },
+    "publishedAt": "2026-12-13T19:34:45Z"
+  },
+  {
+    "title": "Terence Tao says AI is making things rough for grad students studying math",
+    "description": "Math students who entered graduate programs in one world, are exiting in another dominated by AI.",
+    "url": "https://www.businessinsider.com/ai-math-grad-students-terence-tao-university-careers-2026-12",
+    "source": {
+      "name": "Business Insider"
+    },
+    "publishedAt": "2026-12-11T10:11:01Z"
+  },
+  {
+    "title": "How to Change How We Teach Math After AI",
+    "description": "Is there a new geometric idea in the recent discoveries by AI ? BTW: My father was a professor of mathematics. He had spent the last two decades of his life working on a new text book to change how math should be taught where the silos of math would be unifie…",
+    "url": "https://www.nextbigfuture.com/2026/12/how-to-change-how-we-teach-math-after-ai.html",
+    "source": {
+      "name": "Next Big Future"
+    },
+    "publishedAt": "2026-12-08T16:19:35Z"
   }
 ]
